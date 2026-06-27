@@ -1,0 +1,29 @@
+# 虚拟环境
+.venv/
+.venv_deps_ok
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 输出文件
+output/
+
+# macOS
+.DS_Store
+
+# 打包产物
+dist/
+build/
+*.spec
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 临时文件
+*.log
+setup_log.txt

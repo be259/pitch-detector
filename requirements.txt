@@ -1,0 +1,14 @@
+# Pitch Detector - Dependencies
+# Python 3.12 required
+# Download: https://www.python.org/downloads/release/python-31212/
+
+PyQt6>=6.5
+numpy>=1.21
+scipy>=1.7
+soundfile>=0.12
+librosa>=0.10
+imageio-ffmpeg>=0.5
+praat-parselmouth>=0.4
+matplotlib>=3.5
+
+mido>=1.3
